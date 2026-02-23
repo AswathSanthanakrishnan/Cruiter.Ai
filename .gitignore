@@ -1,0 +1,22 @@
+# macOS / Finder
+.DS_Store
+
+# Editors / IDEs
+.vscode/
+.cursor/
+
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+
+# Data / archives (keep raw datasets out of git)
+*.csv
+*.rar
+*.zip
+*.7z
+
+# Allow the small keyword lists needed by the filter script
+!Company level main/positive.csv
+!Company level main/negative.csv
+
